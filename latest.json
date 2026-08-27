@@ -1,0 +1,11 @@
+{
+  "version": "4.10.0",
+  "notes": "Запасной сервер обновлений через jsDelivr — обновления приходят даже когда провайдер блокирует хранилище GitHub",
+  "pub_date": "2026-08-27T13:19:45Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVklsNjFiREIwb1RkdmZ1NW9GdjNnb2YwYTVoTm1LaGpvd25zVTVuUUdnNEhibmxQT21SN2pSNVozcitzV0RZakxRazU1MWUwZlgyTnB1Rms4Mm9TWjZJbGdXd2p3eFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3ODM2NzQ4CWZpbGU60KHRgtC+0L8g0L/QtdGA0LLRi9C8XzQuMTAuMF94NjQtc2V0dXAuZXhlCk1HcFJGTmVwSTJ6eDRaQ3dOdW52WExYdUtYK2hiVlJkMkVIaDFqNUpXMU14NUxOdEVXTnBreS9sdWp1alRpM00wbm5hTlBORHdJZnJkbWZyaVdvbURBPT0K",
+      "url": "https://cdn.jsdelivr.net/gh/Kicher2006/stop-pervym-releases@v4.10.0/stop-pervym-setup.exe"
+    }
+  }
+}
